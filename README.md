@@ -1,4 +1,4 @@
-# 🖱️ Custom Right-Click Menu
+# Custom Right-Click Menu 🖱️
 
 A custom context menu built with HTML, CSS & JavaScript that replaces the browser's default right-click menu.
 
